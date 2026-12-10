@@ -1,659 +1,220 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
-  <title></title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
-
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: iPortfolio - v3.7.0
-  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ramesh Banjade | Web Developer, AI and Digital Marketing</title>
+<meta name="description" content="Portfolio of Ramesh Banjade: web development, AI tools and digital marketing.">
+<link href="assets/img/favicon.png" rel="icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="assets/css/redesign.css" rel="stylesheet">
+<script>try{var t=localStorage.getItem('rb-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
-
 <body>
 
-  <!-- ======= Mobile nav toggle button ======= -->
-  <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
+<header class="wrap topbar">
+  <a href="#top" class="brand">Ramesh Banjade</a>
+  <div class="topbar-right">
+    <nav class="nav" aria-label="Main">
+      <a href="#tracks">Skills</a><a href="#workflow">AI workflow</a><a href="#projects">Projects</a><a href="#analytics">Analytics</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="pill theme-btn" id="themeBtn" type="button" aria-label="Switch color theme">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>
+      <span id="themeLabel">Light mode</span>
+    </button>
+  </div>
+</header>
 
-  <!-- ======= Header ======= -->
-  <header id="header">
-    <div class="d-flex flex-column">
-
-      <div class="profile">
-        <img src="assets/img/profile.jpg" alt="" class="img-fluid rounded-circle">
-        <h1 class="text-light"><a href="index.html">Ramesh Banjade</a></h1>
-        <div class="social-links mt-3 text-center">
-          <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
-          <a href="https://www.facebook.com/ramesh.banjade55" class="facebook"><i class="bx bxl-facebook"></i></a>
-          <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>
-          <a href="#" class="google-plus"><i class="bx bxl-skype"></i></a>
-          <a href="#" class="linkedin"><i class="bx bxl-linkedin"></i></a>
-        </div>
+<main id="top">
+<section class="hero">
+  <div class="orb orb-a"></div><div class="orb orb-b"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="status rise"><span class="dot"></span>Available for freelance work · Canada</div>
+      <h1 class="rise" style="animation-delay:.08s">Technology and marketing that help businesses <span class="shine">grow.</span></h1>
+      <p class="lead rise" style="animation-delay:.16s">I'm Ramesh, a web developer interested in how IT, AI, data and digital marketing work together. Below are the skills I'm building, how I'd approach AI-assisted marketing, and the projects I'm working on.</p>
+      <div class="cta rise" style="animation-delay:.24s">
+        <a class="btn btn-primary" href="#projects">See projects</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
       </div>
-
-      <nav id="navbar" class="nav-menu navbar">
-        <ul>
-          <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
-          <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
-          <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Resume</span></a></li>
-          <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>Portfolio</span></a></li>
-          <li><a href="#services" class="nav-link scrollto"><i class="bx bx-server"></i> <span>Services</span></a></li>
-          <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
-        </ul>
-      </nav><!-- .nav-menu -->
-    </div>
-  </header><!-- End Header -->
-
-  <!-- ======= Hero Section ======= -->
-  <section id="hero" class="d-flex flex-column justify-content-center align-items-center">
-    <div class="hero-container" data-aos="fade-in">
-      <h1>Ramesh Banjade</h1>
-      <p>I'm <span class="typed" data-typed-items="Designer, Developer, Freelancer, Photographer"></span></p>
-    </div>
-  </section><!-- End Hero -->
-
-  <main id="main">
-
-    <!-- ======= About Section ======= -->
-    <section id="about" class="about">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>About</h2>
-          <p>It's me Ramesh.I have completed my bachelor's degree in computer science and information technology</p>
-        </div>
-
-        <div class="row">
-          <div class="col-lg-4" data-aos="fade-right">
-            <img src="assets/img/profile-img.jpg" class="img-fluid" alt="">
-          </div>
-          <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-            <h3>IT Enthusiast &amp; Web Developer.</h3>
-            <p class="fst-italic">
-              
-            </p>
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>09 May 1998</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <span>www.example.com</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+9779867020701</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Kathmandu,nepal</span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>23</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>Bachelor</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>PhEmailone:</strong> <span>ramesh.banjade55@gmail.com</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Freelance:</strong> <span>Available</span></li>
-                </ul>
-              </div>
-            </div>
-            <p>
-              
-            </p>
-          </div>
-        </div>
-
-      </div>
-    </section><!-- End About Section -->
-
-    <!-- ======= Facts Section ======= -->
-    <section id="facts" class="facts">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Facts</h2>
-          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
-        </div>
-
-        <div class="row no-gutters">
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up">
-            <div class="count-box">
-              <i class="bi bi-emoji-smile"></i>
-              <span data-purecounter-start="0" data-purecounter-end="232" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Happy Clients</strong> consequuntur quae</p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="100">
-            <div class="count-box">
-              <i class="bi bi-journal-richtext"></i>
-              <span data-purecounter-start="0" data-purecounter-end="521" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Projects</strong> adipisci atque cum quia aut</p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="200">
-            <div class="count-box">
-              <i class="bi bi-headset"></i>
-              <span data-purecounter-start="0" data-purecounter-end="1453" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Hours Of Support</strong> aut commodi quaerat</p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="300">
-            <div class="count-box">
-              <i class="bi bi-people"></i>
-              <span data-purecounter-start="0" data-purecounter-end="32" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Hard Workers</strong> rerum asperiores dolor</p>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </section><!-- End Facts Section -->
-
-    <!-- ======= Skills Section ======= -->
-    <section id="skills" class="skills section-bg">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Skills</h2>
-          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
-        </div>
-
-        <div class="row skills-content">
-
-          <div class="col-lg-6" data-aos="fade-up">
-
-            <div class="progress">
-              <span class="skill">HTML <i class="val">100%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">CSS <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">JavaScript <i class="val">75%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-          </div>
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-
-            <div class="progress">
-              <span class="skill">PHP <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">WordPress/CMS <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Photoshop <i class="val">55%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-    </section><!-- End Skills Section -->
-
-    <!-- ======= Resume Section ======= -->
-    <section id="resume" class="resume">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Resume</h2>
-          <p>An enthusiastic and professional Youth, who believe in positive Change and Development in Information Technology.I am looking to build up carrier in the field of Information Technology and Social development within a suitable challenging role.</p>
-        </div>
-
-        <div class="row">
-          <div class="col-lg-6" data-aos="fade-up">
-            <h3 class="resume-title">Sumary</h3>
-            <div class="resume-item pb-0">
-              <h4>Ramesh Banjade</h4>
-              <p><em>An enthusiastic and professional Youth, who believe in positive Change and Development in Information Technology.</em></p>
-              <ul>
-                <li>Kathmandu nepal</li>
-                <li>9779867020701</li>
-                <li>ramesh.banjade55@gmail.com</li>
-              </ul>
-            </div>
-
-            <h3 class="resume-title">Education</h3>
-            <!-- <div class="resume-item">
-              <h4>Master of Fine Arts &amp; Graphic Design</h4>
-              <h5>2015 - 2016</h5>
-              <p><em>Rochester Institute of Technology, Rochester, NY</em></p>
-              <p>Qui deserunt veniam. Et sed aliquam labore tempore sed quisquam iusto autem sit. Ea vero voluptatum qui ut dignissimos deleniti nerada porti sand markend</p>
-            </div> -->
-            <div class="resume-item">
-              <h4>Bachelor of computer science and information Technology</h4>
-              <h5>2016-2021</h5>
-              <p><em>Tribhuvan university nepal </em></p>
-              <p>Bachelors of Science in Computer Science and Information Technology (BSc. CSIT) is a four year course affiliated to Tribhuvan University designed to provide the student with all sorts of knowledge in the field of Information Technology and Computing</p>
-            </div>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Flutter mobile application developer</h3>
-            <div class="resume-item">
-              <h4></h4>
-              <h5>May 2021- Aug 2021</h5>
-              <p><em>Butwal nepal </em></p>
-              <ul>
-                <li>Lead in the design, development, and implementation of the graphic, layout, and production communication materials</li>
-                <!-- <li>Delegate tasks to the 7 members of the design team and provide counsel on all aspects of the project. </li> -->
-                <!-- <li>Supervise the assessment of all graphic materials in order to ensure quality and accuracy of the design</li> -->
-                <!-- <li>Oversee the efficient use of production project budgets ranging from $2,000 - $25,000</li> -->
-              </ul>
-            </div>
-            <!-- <div class="resume-item">
-              <h4>Graphic design specialist</h4>
-              <h5>2017 - 2018</h5>
-              <p><em>Stepping Stone Advertising, New York, NY</em></p>
-              <ul>
-                <li>Developed numerous marketing programs (logos, brochures,infographics, presentations, and advertisements).</li>
-                <li>Managed up to 5 projects or tasks at a given time while under pressure</li>
-                <li>Recommended and consulted with clients on the most appropriate graphic design</li>
-                <li>Created 4+ design presentations and proposals a month for clients and account managers</li>
-              </ul>
-            </div> -->
-          </div>
-        </div>
-
-      </div>
-    </section><!-- End Resume Section -->
-
-    <!-- ======= Portfolio Section ======= -->
-    <section id="portfolio" class="portfolio section-bg">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Portfolio</h2>
-          <p></p>
-        </div>
-
-        <div class="row" data-aos="fade-up">
-          <div class="col-lg-12 d-flex justify-content-center">
-            <ul id="portfolio-flters">
-              <li data-filter="*" class="filter-active">All</li>
-              <li data-filter=".filter-app">App</li>
-              <li data-filter=".filter-card">Card</li>
-              <li data-filter=".filter-web">Web</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="100">
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-1.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-1.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App 1"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-2.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-2.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 3"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-3.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-3.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App 2"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-4.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-4.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 2"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-5.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-5.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 2"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-6.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-6.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="App 3"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-7.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-7.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 1"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-8.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-8.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 3"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-9.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-9.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 3"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </section><!-- End Portfolio Section -->
-
-    <!-- ======= Services Section ======= -->
-    <section id="services" class="services">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Services</h2>
-          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
-        </div>
-
-        <div class="row">
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up">
-            <div class="icon"><i class="bi bi-briefcase"></i></div>
-            <h4 class="title"><a href="">Lorem Ipsum</a></h4>
-            <p class="description">Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident</p>
-          </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="100">
-            <div class="icon"><i class="bi bi-card-checklist"></i></div>
-            <h4 class="title"><a href="">Dolor Sitema</a></h4>
-            <p class="description">Minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat tarad limino ata</p>
-          </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="200">
-            <div class="icon"><i class="bi bi-bar-chart"></i></div>
-            <h4 class="title"><a href="">Sed ut perspiciatis</a></h4>
-            <p class="description">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur</p>
-          </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="300">
-            <div class="icon"><i class="bi bi-binoculars"></i></div>
-            <h4 class="title"><a href="">Magni Dolores</a></h4>
-            <p class="description">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum</p>
-          </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="400">
-            <div class="icon"><i class="bi bi-brightness-high"></i></div>
-            <h4 class="title"><a href="">Nemo Enim</a></h4>
-            <p class="description">At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque</p>
-          </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="500">
-            <div class="icon"><i class="bi bi-calendar4-week"></i></div>
-            <h4 class="title"><a href="">Eiusmod Tempor</a></h4>
-            <p class="description">Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi</p>
-          </div>
-        </div>
-
-      </div>
-    </section><!-- End Services Section -->
-
-    <!-- ======= Testimonials Section ======= -->
-    <section id="testimonials" class="testimonials section-bg">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Testimonials</h2>
-          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
-        </div>
-
-        <div class="testimonials-slider swiper" data-aos="fade-up" data-aos-delay="100">
-          <div class="swiper-wrapper">
-
-            <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
-                <h3>Saul Goodman</h3>
-                <h4>Ceo &amp; Founder</h4>
-              </div>
-            </div><!-- End testimonial item -->
-
-            <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="100">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
-                <h3>Sara Wilsson</h3>
-                <h4>Designer</h4>
-              </div>
-            </div><!-- End testimonial item -->
-
-            <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="200">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
-                <h3>Jena Karlis</h3>
-                <h4>Store Owner</h4>
-              </div>
-            </div><!-- End testimonial item -->
-
-            <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="300">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
-                <h3>Matt Brandon</h3>
-                <h4>Freelancer</h4>
-              </div>
-            </div><!-- End testimonial item -->
-
-            <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="400">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam enim culpa labore duis sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
-                <h3>John Larson</h3>
-                <h4>Entrepreneur</h4>
-              </div>
-            </div><!-- End testimonial item -->
-
-          </div>
-          <div class="swiper-pagination"></div>
-        </div>
-
-      </div>
-    </section><!-- End Testimonials Section -->
-
-    <!-- ======= Contact Section ======= -->
-    <section id="contact" class="contact">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Contact</h2>
-          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
-        </div>
-
-        <div class="row" data-aos="fade-in">
-
-          <div class="col-lg-5 d-flex align-items-stretch">
-            <div class="info">
-              <div class="address">
-                <i class="bi bi-geo-alt"></i>
-                <h4>Location:</h4>
-                <p>Kathmandu,Nepal</p>
-              </div>
-
-              <div class="email">
-                <i class="bi bi-envelope"></i>
-                <h4>Email:</h4>
-                <p>Ramesh.Banjade55@gmail.com</p>
-              </div>
-
-              <div class="phone">
-                <i class="bi bi-phone"></i>
-                <h4>Call:</h4>
-                <p>9779867020701</p>
-              </div>
-
-              <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12097.433213460943!2d-74.0062269!3d40.7101282!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xb89d1fe6bc499443!2sDowntown+Conference+Center!5e0!3m2!1smk!2sbg!4v1539943755621" frameborder="0" style="border:0; width: 100%; height: 290px;" allowfullscreen></iframe>
-            </div>
-
-          </div>
-
-          <div class="col-lg-7 mt-5 mt-lg-0 d-flex align-items-stretch">
-            <form action="forms/contact.php" method="post" role="form" class="php-email-form">
-              <div class="row">
-                <div class="form-group col-md-6">
-                  <label for="name">Your Name</label>
-                  <input type="text" name="name" class="form-control" id="name" required>
-                </div>
-                <div class="form-group col-md-6">
-                  <label for="name">Your Email</label>
-                  <input type="email" class="form-control" name="email" id="email" required>
-                </div>
-              </div>
-              <div class="form-group">
-                <label for="name">Subject</label>
-                <input type="text" class="form-control" name="subject" id="subject" required>
-              </div>
-              <div class="form-group">
-                <label for="name">Message</label>
-                <textarea class="form-control" name="message" rows="10" required></textarea>
-              </div>
-              <div class="my-3">
-                <div class="loading">Loading</div>
-                <div class="error-message"></div>
-                <div class="sent-message">Your message has been sent. Thank you!</div>
-              </div>
-              <div class="text-center"><button type="submit">Send Message</button></div>
-            </form>
-          </div>
-
-        </div>
-
-      </div>
-    </section><!-- End Contact Section -->
-
-  </main><!-- End #main -->
-
-  <!-- ======= Footer ======= -->
-  <footer id="footer">
-    <div class="container">
-      <div class="copyright">
-        &copy; Copyright <strong><span>@ramesh</span></strong>
-      </div>
-      <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you purchased the pro version. -->
-        <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/ -->
-        
+      <div class="chips rise" style="animation-delay:.32s">
+        <span class="chip">Information technology</span><span class="chip">Artificial intelligence</span><span class="chip">Digital marketing</span><span class="chip">Business analytics</span><span class="chip">Marketing automation</span><span class="chip">Business growth and entrepreneurship</span>
       </div>
     </div>
-  </footer><!-- End  Footer -->
+    <div class="hero-photo rise" style="animation-delay:.2s">
+      <div class="photo-ring"><img src="assets/img/ramesh.jpg" alt="Portrait of Ramesh Banjade" width="900" height="1200"></div>
+    </div>
+  </div>
+</section>
 
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+<section id="tracks" class="section">
+  <div class="wrap stack">
+    <div class="head reveal">
+      <div class="eyebrow">Two tracks, one goal</div>
+      <h2>AI and technology, and digital marketing.</h2>
+      <p class="muted">Pick a category to see what it covers. These are self-assessed focus areas I'm building. No professional marketing roles or certifications are claimed.</p>
+    </div>
+    <div class="two">
+      <article class="card track tech lift reveal">
+        <h3 class="track-title a1">AI and Technology</h3>
+        <div class="tabs" id="techTabs" role="group" aria-label="AI and Technology categories"></div>
+        <div class="panel"><p class="muted" id="techBlurb"></p><div class="tags a1-border" id="techItems"></div></div>
+      </article>
+      <article class="card track mkt lift reveal">
+        <h3 class="track-title a2">Digital Marketing</h3>
+        <div class="tabs" id="mktTabs" role="group" aria-label="Digital Marketing categories"></div>
+        <div class="panel"><p class="muted" id="mktBlurb"></p><div class="tags a2-border" id="mktItems"></div></div>
+      </article>
+    </div>
+  </div>
+</section>
 
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/purecounter/purecounter.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/typed.js/typed.min.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
+<section id="workflow" class="section alt">
+  <div class="wrap stack">
+    <div class="head reveal">
+      <div class="eyebrow">Learning interest</div>
+      <h2>An AI-assisted marketing workflow</h2>
+      <p class="muted">How I'd combine AI tools with human judgment, from research to reporting. This is a workflow I'm designing and learning, not a record of client work.</p>
+    </div>
+    <div class="steps" id="steps" role="group" aria-label="Workflow steps"></div>
+    <div class="three">
+      <div class="card"><div class="label a1">What AI can do</div><p id="stepAi"></p></div>
+      <div class="card"><div class="label a2">What a person still does</div><p id="stepHuman"></p></div>
+      <div class="card"><div class="label muted">Tools I'm exploring</div><div class="tags plain" id="stepTools"></div></div>
+    </div>
+    <div>
+      <p class="muted small">Where AI can help marketing operations</p>
+      <div class="tags plain wide">
+        <span>AI content strategy</span><span>AI-assisted copywriting</span><span>AI video generation</span><span>AI image generation</span><span>AI-powered SEO research</span><span>AI audience analysis</span><span>Marketing automation</span><span>AI ad optimization</span><span>Social media workflows</span><span>AI support chatbots</span>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
+<section id="projects" class="section">
+  <div class="wrap stack">
+    <div class="head-row reveal">
+      <div class="head">
+        <div class="eyebrow">Practical projects</div>
+        <h2>Project showcase</h2>
+        <p class="muted">Placeholders for now. In each card, replace the dashed box with an <code>&lt;img&gt;</code> (screenshot, analytics export, report page or video thumbnail), then replace the bracketed text with the real goal, approach and result. Remove any card you don't need.</p>
+      </div>
+      <div class="tabs" id="projFilters" role="group" aria-label="Filter projects"></div>
+    </div>
+    <div class="grid4" id="projGrid">
+      <!-- To add a real image: replace <div class="slot">...</div> with <img src="assets/img/portfolio/your-file.jpg" alt="Describe the image"> -->
+      <article class="card proj lift" data-group="tech"><div class="slot">Add image</div><div class="proj-body"><div class="tag-line a1">AI AND TECHNOLOGY · APP</div><h3>[PROJECT NAME]</h3><p class="muted small">[GOAL · APPROACH · RESULT]</p></div></article>
+      <article class="card proj lift" data-group="tech"><div class="slot">Add image</div><div class="proj-body"><div class="tag-line a1">AI AND TECHNOLOGY · WEB</div><h3>[PROJECT NAME]</h3><p class="muted small">[GOAL · APPROACH · RESULT]</p></div></article>
+      <article class="card proj lift" data-group="tech"><div class="slot">Add image</div><div class="proj-body"><div class="tag-line a1">AI AND TECHNOLOGY · WEB</div><h3>[PROJECT NAME]</h3><p class="muted small">[GOAL · APPROACH · RESULT]</p></div></article>
+      <article class="card proj lift" data-group="mkt"><div class="slot">Add image</div><div class="proj-body"><div class="tag-line a2">DIGITAL MARKETING</div><h3>Social media brand development</h3><p class="muted small">[GOAL · APPROACH · RESULT]</p></div></article>
+      <article class="card proj lift" data-group="mkt"><div class="slot">Add image</div><div class="proj-body"><div class="tag-line a2">DIGITAL MARKETING</div><h3>Facebook organic growth strategy</h3><p class="muted small">[GOAL · APPROACH · RESULT]</p></div></article>
+      <article class="card proj lift" data-group="mkt"><div class="slot">Add image</div><div class="proj-body"><div class="tag-line a2">DIGITAL MARKETING · AI</div><h3>AI-powered content creation workflow</h3><p class="muted small">[GOAL · APPROACH · RESULT]</p></div></article>
+      <article class="card proj lift" data-group="mkt"><div class="slot">Add image</div><div class="proj-body"><div class="tag-line a2">DIGITAL MARKETING</div><h3>YouTube channel growth strategy</h3><p class="muted small">[GOAL · APPROACH · RESULT]</p></div></article>
+      <article class="card proj lift" data-group="mkt"><div class="slot">Add image</div><div class="proj-body"><div class="tag-line a2">DIGITAL MARKETING · SEO</div><h3>SEO-optimized website</h3><p class="muted small">[GOAL · APPROACH · RESULT]</p></div></article>
+      <article class="card proj lift" data-group="mkt"><div class="slot">Add image</div><div class="proj-body"><div class="tag-line a2">DIGITAL MARKETING · ANALYTICS</div><h3>Digital marketing campaign analysis</h3><p class="muted small">[GOAL · APPROACH · RESULT]</p></div></article>
+      <article class="card proj lift" data-group="mkt"><div class="slot">Add image</div><div class="proj-body"><div class="tag-line a2">DIGITAL MARKETING</div><h3>Small business digital marketing strategy</h3><p class="muted small">[GOAL · APPROACH · RESULT]</p></div></article>
+      <article class="card proj lift" data-group="mkt"><div class="slot">Add image</div><div class="proj-body"><div class="tag-line a2">DIGITAL MARKETING · AI</div><h3>AI-powered social media automation</h3><p class="muted small">[GOAL · APPROACH · RESULT]</p></div></article>
+    </div>
+  </div>
+</section>
 
+<section id="analytics" class="section alt">
+  <div class="wrap stack">
+    <div class="head reveal">
+      <div class="eyebrow a2">Business analytics</div>
+      <h2>Marketing analytics dashboard</h2>
+    </div>
+    <div class="notice"><span class="badge">SAMPLE DATA</span><span>Every number here is made up to show the layout. None of it is a real result. Replace it when real analytics accounts are connected.</span></div>
+    <div class="kpis" id="kpis"></div>
+    <div class="card big">
+      <div class="bar-row">
+        <div class="tabs" id="metricTabs" role="group" aria-label="Metric"></div>
+        <div class="tabs" id="viewTabs" role="group" aria-label="View"></div>
+      </div>
+      <div class="chart-head">
+        <h3 id="metricLabel"></h3>
+        <div class="muted">Week <span id="hoverWeek"></span>: <strong class="tx" id="hoverVal"></strong></div>
+      </div>
+      <div id="chartView" class="chart-wrap">
+        <div class="ylabels"><span id="yTop"></span><span id="yMid"></span><span>0</span></div>
+        <div class="chart-col">
+          <div class="plot" id="plot" tabindex="0" aria-label="Sample line chart. Use left and right arrow keys to move between weeks.">
+            <svg viewBox="0 0 600 240" preserveAspectRatio="none" aria-hidden="true">
+              <line x1="0" y1="8" x2="600" y2="8" class="grid"/><line x1="0" y1="120" x2="600" y2="120" class="grid"/><line x1="0" y1="232" x2="600" y2="232" class="axis"/>
+              <polyline id="line" fill="none" stroke-linejoin="round"/>
+            </svg>
+            <div class="cross" id="cross"></div><div class="dotm" id="dotm"></div>
+          </div>
+          <div class="xlabels"><span>Week 1</span><span>Week 4</span><span>Week 8</span><span>Week 12</span></div>
+        </div>
+      </div>
+      <div id="tableView" class="table-wrap" hidden>
+        <table><thead><tr><th>Week</th><th class="r" id="tableHead"></th></tr></thead><tbody id="tableBody"></tbody></table>
+      </div>
+    </div>
+    <div class="two">
+      <div class="card big"><h3>Engagement rate by platform (sample)</h3><div class="bars" id="platforms"></div></div>
+      <div class="card big"><h3>Audience age groups (sample)</h3><div class="bars" id="ages"></div></div>
+    </div>
+    <div class="card big">
+      <h3>Campaign performance (sample)</h3>
+      <div class="table-wrap">
+        <table class="min"><thead><tr><th>Campaign</th><th class="r">Impressions</th><th class="r">Clicks</th><th class="r">Click rate</th><th class="r">Conversions</th></tr></thead>
+        <tbody>
+          <tr><td>Sample campaign A</td><td class="r">42,000</td><td class="r">1,260</td><td class="r">3.0%</td><td class="r">58</td></tr>
+          <tr><td>Sample campaign B</td><td class="r">28,500</td><td class="r">740</td><td class="r">2.6%</td><td class="r">31</td></tr>
+          <tr><td>Sample campaign C</td><td class="r">61,200</td><td class="r">1,530</td><td class="r">2.5%</td><td class="r">40</td></tr>
+          <tr><td>Sample campaign D</td><td class="r">15,800</td><td class="r">640</td><td class="r">4.1%</td><td class="r">47</td></tr>
+        </tbody></table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="wrap two-wide">
+    <div class="head reveal">
+      <div class="eyebrow">About</div>
+      <h2>Technology first, with growth in mind.</h2>
+      <p class="muted">I hold a BSc in Computer Science and Information Technology from Tribhuvan University. I'm interested in where IT, AI, business analytics, marketing automation and entrepreneurship overlap, and in how digital tools and data help businesses grow. [ADD A SHORT PERSONAL PARAGRAPH]</p>
+    </div>
+    <div class="reveal">
+      <div class="eyebrow">Education and experience</div>
+      <div class="timeline">
+        <div class="tl-row"><div class="muted tl-date">2016 – 2021</div><div><h3>BSc. Computer Science and IT</h3><p class="muted">Tribhuvan University</p></div></div>
+        <div class="tl-row"><div class="muted tl-date">May – Aug 2021</div><div><h3>Flutter mobile application developer</h3><p class="muted">Butwal, Nepal · [COMPANY NAME]</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section alt">
+  <div class="wrap two-wide">
+    <div class="head reveal">
+      <div class="eyebrow">Contact</div>
+      <h2 class="big-h">Have a project in mind?</h2>
+      <p class="muted">Based in Canada and open to freelance work. Tell me what you need and I'll reply soon.</p>
+      <div class="muted contact-lines">
+        <a href="mailto:ramesh.banjade55@gmail.com">ramesh.banjade55@gmail.com</a>
+        <span>[YOUR PHONE]</span>
+        <a class="a1" href="https://www.facebook.com/ramesh.banjade55" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <!-- GitHub Pages cannot run PHP. This opens the visitor's email app. For an in-page form, swap the action for a Formspree endpoint. -->
+    <form class="form" action="mailto:ramesh.banjade55@gmail.com" method="post" enctype="text/plain">
+      <label>Name<input type="text" name="name" autocomplete="name"></label>
+      <label>Email<input type="email" name="email" autocomplete="email"></label>
+      <label>Message<textarea name="message" rows="5"></textarea></label>
+      <button class="btn btn-primary" type="submit">Send message</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="wrap foot"><div>© 2026 Ramesh Banjade</div><a href="#top">Back to top</a></footer>
+
+<script src="assets/js/redesign.js"></script>
 </body>
-
 </html>
